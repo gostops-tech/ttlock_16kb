@@ -13,11 +13,11 @@ A new flutter plugin project.
   s.license          = "MIT"
   s.author           = { 'Your Company' => 'email@example.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
-  s.public_header_files = 'Classes/**/*.h'
+  s.source_files = 'ttlock_flutter/Sources/ttlock_flutter/**/*.{h,m}'
+  s.public_header_files = 'ttlock_flutter/Sources/ttlock_flutter/include/**/*.h'
   s.dependency 'Flutter'
-  s.platform = :ios, '11.0'
-  s.dependency 'TTLock', '3.5.4'
+  s.platform = :ios, '15.0'
+  s.dependency 'TTLock', '3.7.0'
   s.static_framework = true
 
   # Flutter.framework does not contain a i386 slice. Only x86_64 simulators are supported.

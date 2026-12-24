@@ -6,7 +6,7 @@ homepage: https://github.com/ttlock/ttlock_flutter.git
 environment:
   # sdk: ">=2.12.0 <4.0.0"
   sdk: ">=3.1.0 <4.0.0"
-  flutter: ">=3.5.1"
+  flutter: ">=3.41.0"
 
 dependencies:
   flutter:
